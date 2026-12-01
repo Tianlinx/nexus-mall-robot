@@ -28,6 +28,7 @@
 - 在线演示：`https://tianlinx.github.io/nexus-mall-robot/`（GitHub Pages，浏览器直接打开即用）。
 
 所有计算都在浏览器本地完成，不上传任何数据。演示页右上角有 RPG 下载入口。
+完整操作说明见 [程序说明 MANUAL.md](MANUAL.md)：运行方式、界面控件、实验流程、算法口径、CSV 字段与常见问题。
 
 ## 功能
 
@@ -54,6 +55,7 @@
 | 路径 | 内容 |
 |---|---|
 | `index.html` | 单文件离线演示（Three.js 已内联） |
+| `MANUAL.md` | 程序说明：运行方式、界面操作、实验流程、算法口径与结果字段 |
 | `rpg.html` | 第三人称 RPG 下载页（GitHub Pages） |
 | `rpg/` | Godot 4.3 工程源码：`scripts/` 7 个 GDScript、`data/nexus_map.json` 真源、`project.godot`、`export_presets.cfg` |
 | `.github/workflows/build-rpg.yml` | 自动构建 Windows exe 并发布 Release |
